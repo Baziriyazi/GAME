@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لیگ قهرمانان تقسیم اعشاری | ریاضی ششم</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap');
+:root{font-family:Vazirmatn,Tahoma,sans-serif;color:#f7f8ff;background:#090f2c}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 12%,#344b9b 0,transparent 34%),radial-gradient(ellipse at 88% 82%,#74377f 0,transparent 33%),linear-gradient(135deg,#090d2a,#151342 55%,#071d3c)}
+.wrap{width:min(1000px,94%);margin:18px auto}header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.brand{font-weight:900}.brand span{color:#7deaff}.pill{border:1px solid #ffffff35;background:#ffffff12;border-radius:99px;padding:7px 13px;color:#d9e8ff;font-size:.88rem}
+main{background:#11183be8;border:1px solid #ffffff28;border-radius:25px;padding:clamp(16px,4vw,32px);box-shadow:0 20px 60px #0007}
+h1{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.35;margin:8px 0;color:white}h2{margin:0 0 12px}.sub{color:#c8d7fb;line-height:2}
+button,input,select{font:inherit}button{border:0;border-radius:13px;padding:11px 16px;font-weight:800;cursor:pointer;color:#142044;background:linear-gradient(110deg,#7ef0e2,#8bd7ff);box-shadow:0 4px 16px #45d8e744}button:hover{filter:brightness(1.08);transform:translateY(-1px)}button:disabled{opacity:.5;cursor:not-allowed;transform:none}.secondary{background:#ffffff15;color:#eef4ff;border:1px solid #ffffff2d;box-shadow:none}.gold{background:linear-gradient(110deg,#ffe58a,#ffad69)}.pink{background:linear-gradient(110deg,#ff9db4,#ffc0a2)}
+.menu,.actions{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}
+.card{border:1px solid #ffffff28;background:linear-gradient(145deg,#ffffff17,#ffffff08);border-radius:17px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:16px 0}.card p{color:#c9d7f6;line-height:1.8;margin:5px 0}
+label{display:block;margin:10px 0 6px;font-weight:700;color:#dce8ff}input,select{width:100%;padding:12px;border-radius:12px;border:2px solid #7185ba;background:#0b1230;color:white;text-align:center;font-size:1.05rem}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}.level{padding:17px;text-align:right;color:white;background:#ffffff12;border:1px solid #ffffff35;box-shadow:none}.level strong{display:block;font-size:1.12rem}.level small{display:block;color:#c4d5ff;margin-top:5px}
+.hidden{display:none!important}.topline{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#d5e4ff;font-weight:800}.track{height:11px;background:#ffffff1c;border-radius:30px;overflow:hidden;margin:12px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#70efc5,#8acbff);transition:width .3s}
+.race{background:#dbe7f4;border-radius:15px;padding:9px 12px;margin:15px 0;color:#18294a;overflow:hidden}.road{height:49px;position:relative;border-bottom:5px dashed #71809a;background:linear-gradient(#dbe7f4 0 48%,#aebed0 48% 100%);border-radius:8px}.car{position:absolute;top:0;left:0;font-size:2.1rem;transition:left .5s ease;filter:drop-shadow(0 3px 2px #536)}.finishline{position:absolute;right:5px;top:2px;font-size:1.7rem}
+.question{font-size:clamp(2rem,7vw,3.4rem);direction:ltr;text-align:center;margin:20px 0;color:white;text-shadow:0 0 20px #6adfff}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.choice{font-size:1.15rem;background:#ffffff13;color:white;border:1px solid #ffffff3a;box-shadow:none}.choice.correct{background:#176a53;border-color:#7ff0bd}.choice.wrong{background:#8d3348;border-color:#ff9eae}
+.feedback{min-height:44px;text-align:center;font-weight:800;line-height:1.9;margin:12px 0;color:#ffe58a}.correction{background:#fff4cf;color:#493514;border-radius:12px;padding:12px;margin:10px 0;font-weight:700;line-height:1.9}
+.timerbox{display:flex;align-items:center;gap:8px}.timer{font-variant-numeric:tabular-nums;background:#ffffff16;border-radius:10px;padding:5px 10px}.timer.low{color:#ff9aa8;animation:pulse .6s infinite alternate}@keyframes pulse{to{transform:scale(1.08)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:15px 0}.stat{background:#ffffff13;border-radius:13px;padding:11px;text-align:center}.stat b{display:block;font-size:1.45rem;color:#8de8ff}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem;min-width:620px}td,th{padding:9px 6px;border-bottom:1px solid #ffffff2b;text-align:center}th{color:#8feaff}.tablewrap{overflow-x:auto}.muted{color:#b9cbed;font-size:.9rem;line-height:1.8}.audio{display:inline-flex;align-items:center;gap:7px}.switchrow{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.switchrow input{width:auto}footer{text-align:center;color:#aabce0;font-size:.8rem;padding:14px}
+@media(max-width:520px){.choices{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
+@media print{body{background:white;color:#17213a}.menu,.no-print,footer{display:none!important}.wrap{width:100%;margin:0}main{background:white;color:#17213a;border:0;box-shadow:none}.card,.stat{background:white;color:#17213a;border:1px solid #aaa}.muted,.sub,.card p{color:#333}th{color:#17213a}td,th{border-color:#aaa}.tablewrap{overflow:visible}table{min-width:0;font-size:9pt}}
+</style></head>
+<body><div class="wrap">
+<header><div class="brand">🏁 <span>لیگ قهرمانان ریاضی</span></div><div class="pill">فصل سوم | تقسیم اعداد اعشاری | پایه ششم</div></header>
+<nav class="menu no-print"><button class="secondary" onclick="show('home')">🏠 خانه</button><button class="secondary" onclick="show('levels')">🏎️ مسابقه</button><button class="secondary" onclick="show('teacher')">👩‍🏫 پنل معلم</button><button class="secondary" onclick="show('guide')">💡 راهنما</button></nav>
+<main>
+<section id="home"><div style="text-align:center;padding:10px 0"><div style="font-size:5rem">🏎️💨🏆</div><div class="pill">مسابقه‌ی بزرگ محاسبه‌گرها</div><h1>قهرمان <span style="color:#7deaff">تقسیم اعشاری</span></h1><p class="sub">ده چالش ریاضی، ماشین مسابقه و یک خط پایان! مهارتت در تقسیم اعشاری را نشان بده.</p></div>
+<div class="card"><label for="student">نام و نام خانوادگی</label><input id="student" maxlength="60" placeholder="نام و نام خانوادگی را وارد کن"></div>
+<div class="grid"><div class="card"><h3>⏱️ مسابقه‌ی زمان‌دار</h3><p>برای هر سؤال ۲۵ ثانیه فرصت داری؛ پاسخ درست ماشین را جلو می‌برد.</p></div><div class="card"><h3>📚 مطابق درس کتاب</h3><p>تقسیم بر عدد طبیعی، تقسیم بر ۱۰ و ۱۰۰ و ۱۰۰۰، و تقسیم بر عدد اعشاری.</p></div></div>
+<div class="actions"><button class="gold" onclick="goLevels()">🚦 شروع مسابقه</button><button class="secondary" onclick="show('guide')">راهنمای بازی</button></div>
+</section>
+
+<section id="levels" class="hidden"><h2>🏁 نوع مسابقه را انتخاب کن</h2><p class="sub">هر مسابقه ۱۰ سؤال دارد. زمان هر سؤال ۲۵ ثانیه است.</p><div class="levels">
+<button class="level" style="border-color:#66e5b7" onclick="start(0)"><strong>🟢 آسان</strong><small>تقسیم اعشاری بر عدد طبیعی و تقسیم‌های ذهنی</small></button>
+<button class="level" style="border-color:#ffdc75" onclick="start(1)"><strong>🟡 متوسط</strong><small>تقسیم بر ۱۰، ۱۰۰، ۱۰۰۰ و تغییر ممیز</small></button>
+<button class="level" style="border-color:#ff91a6" onclick="start(2)"><strong>🔴 سخت</strong><small>تقسیم بر عدد اعشاری و تبدیل به تقسیم با مقسوم‌علیه طبیعی</small></button></div><button class="secondary" onclick="show('home')">بازگشت</button></section>
+
+<section id="game" class="hidden"><div class="topline"><span id="levelTitle">سطح آسان</span><span id="qCount">سؤال ۱ از ۱۰</span><span class="timerbox">⏱️ <span class="timer" id="timer">۲۵</span> ثانیه</span><span id="score">⭐ ۰</span></div><div class="track"><div class="bar" id="bar"></div></div>
+<div class="race"><div class="road"><span class="finishline">🏁</span><span class="car" id="car">🏎️</span></div><div class="muted" style="color:#243b58;text-align:center">هر پاسخ درست، ماشینت را به خط پایان نزدیک‌تر می‌کند!</div></div>
+<p class="muted" id="instruction"></p><div class="question" id="question"></div><div class="muted" style="text-align:center">یک پاسخ را انتخاب کن:</div><div class="choices" id="choices"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="correction" class="correction hidden"></div><div class="actions"><button id="next" class="gold" onclick="advance()" disabled>سؤال بعدی ←</button><button class="secondary" onclick="leaveGame()">خروج از مسابقه</button></div></section>
+
+<section id="finish" class="hidden"><div style="text-align:center;font-size:4rem">🏆🚗</div><h2 style="text-align:center">مسابقه تمام شد!</h2><p class="sub" id="finishText"></p><div class="stats"><div class="stat"><b id="fCorrect">۰</b>پاسخ درست</div><div class="stat"><b id="fScore">۰</b>امتیاز</div><div class="stat"><b id="fPercent">۰٪</b>موفقیت</div></div><div class="actions"><button onclick="show('levels')">مسابقه‌ی دیگر</button><button class="secondary" onclick="show('teacher')">پنل معلم</button><button class="gold" onclick="show('home')">خانه</button></div></section>
+
+<section id="teacher" class="hidden"><h2>👩‍🏫 پنل معلم | گزارش عملکرد کلاس</h2><p class="muted">این بخش برای معلم است: نتیجه‌ی هر تلاش، سطح، درصد موفقیت، پاسخ انتخابی و پاسخ درست هر سؤال را بررسی کن. داده‌ها روی همین دستگاه و همین مرورگر ذخیره می‌شوند.</p><div id="teacherContent"></div><div class="actions no-print"><button onclick="window.print()">🖨️ چاپ گزارش معلم</button><button class="secondary" onclick="exportCSV()">⬇️ دریافت CSV</button><button class="secondary" onclick="show('home')">خانه</button><button class="pink" onclick="clearResults()">پاک کردن همه‌ی نتایج</button></div></section>
+
+<section id="guide" class="hidden"><h2>💡 راهنمای مسابقه و نکته‌های درس</h2><div class="card"><p>۱. نام و نام خانوادگی‌ات را بنویس و یکی از سه سطح را انتخاب کن.</p><p>۲. در هر سؤال ۲۵ ثانیه فرصت داری تا یک گزینه را انتخاب کنی.</p><p>۳. اگر پاسخ اشتباه باشد یا زمان تمام شود، پاسخ درست و توضیح روش حل نمایش داده می‌شود.</p><p>۴. برای تقسیم بر عدد اعشاری، مقسوم و مقسوم‌علیه را در یک عدد یکسان مثل ۱۰ یا ۱۰۰ ضرب می‌کنیم تا مقسوم‌علیه طبیعی شود؛ خارج‌قسمت تغییر نمی‌کند.</p><p>۵. در تقسیم بر ۱۰، ۱۰۰ و ۱۰۰۰، ممیز به‌ترتیب یک، دو و سه رقم به سمت چپ جابه‌جا می‌شود.</p><p>۶. معلم می‌تواند در پنل معلم، کارنامه و جزئیات پاسخ‌های دانش‌آموزان را ببیند و چاپ کند.</p></div><button class="gold" onclick="goLevels()">آماده‌ام؛ شروع کنیم! 🏁</button></section>
+</main><footer>با تمرین، دقت و پشتکار، قهرمان ریاضی شو! 🌟</footer></div>
+<script>
+const PERSIAN='۰۱۲۳۴۵۶۷۸۹';
+function fa(v){return String(v).replace(/\d/g,d=>PERSIAN[+d]).replace(/\./g,'٫');}
+function en(s){return String(s).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/٫/g,'.').replace(/٬/g,'');}
+const $=id=>document.getElementById(id), LEVELS=['آسان','متوسط','سخت'],TIME=25;
+let level=0,qs=[],index=0,score=0,correct=0,locked=false,remaining=TIME,interval=null,attempt=[],results=loadResults();
+function loadResults(){try{return JSON.parse(localStorage.getItem('decimalRaceTeacherV2')||'[]')}catch(e){return []}}
+function saveResults(){localStorage.setItem('decimalRaceTeacherV2',JSON.stringify(results))}
+function show(id){stopTimer();['home','levels','game','finish','teacher','guide'].forEach(x=>$(x).classList.toggle('hidden',x!==id));if(id==='teacher')renderTeacher();window.scrollTo({top:0,behavior:'smooth'});}
+function goLevels(){if(!$('student').value.trim()){alert('اول نام دانش‌آموز را بنویس.');$('student').focus();return;}show('levels');}
+function round(n){return Math.round((n+Number.EPSILON)*1000)/1000;}
+function qobj(a,b,ans,explain,topic){return {a,b,ans:round(ans),explain,topic};}
+function makeQuestion(l){
+ let a,b,ans,ex,topic;
+ if(l===0){
+  let type=Math.floor(Math.random()*3);
+  if(type===0){b=[2,4,5,25][Math.floor(Math.random()*4)];ans=[.4,.6,1.2,1.5,2.4,3.2,4.5,5.5,6.4,7.2][Math.floor(Math.random()*10)];a=round(b*ans);if(b===5)ex=`برای تقسیم بر ۵، عدد را در ۲ ضرب و سپس بر ۱۰ تقسیم می‌کنیم: ${fa(a)} × ۲ ÷ ۱۰ = ${fa(ans)}.`;
+  else if(b===25)ex=`برای تقسیم بر ۲۵، عدد را در ۴ ضرب و سپس بر ۱۰۰ تقسیم می‌کنیم: ${fa(a)} × ۴ ÷ ۱۰۰ = ${fa(ans)}.`;
+  else if(b===4)ex=`برای تقسیم بر ۴، می‌توانیم عدد را دو بار بر ۲ تقسیم کنیم. حاصل ${fa(ans)} است.`;
+  else ex=`تقسیم ${fa(a)} بر ${fa(b)} را مانند تقسیم معمولی انجام می‌دهیم و ممیز خارج‌قسمت را درست قرار می‌دهیم. حاصل ${fa(ans)} است.`;
+  topic='تقسیم اعشاری بر طبیعی و راهبرد ذهنی';}
+  else if(type===1){b=[2,4,5,8][Math.floor(Math.random()*4)];ans=[.06,.08,.12,.15,.24,.32,.45,.56][Math.floor(Math.random()*8)];a=round(b*ans);ex=`${fa(a)} را می‌توان به ${fa(b)} گروه مساوی تقسیم کرد؛ سهم هر گروه ${fa(ans)} است.`;topic='تقسیم ذهنی اعشار';}
+  else {b=[2,4,5,10][Math.floor(Math.random()*4)];a=[12.4,15.6,24.8,36.5,42.5,56.4][Math.floor(Math.random()*6)];ans=round(a/b);ex=`تقسیم را رقم به رقم انجام می‌دهیم و ممیز خارج‌قسمت را هم‌ردیف ممیز مقسوم می‌گذاریم. حاصل ${fa(ans)} است.`;topic='تقسیم اعشاری بر طبیعی';}
+ } else if(l===1){
+  let k=[10,100,1000][Math.floor(Math.random()*3)];let base=[.24,.37,1.25,2.48,4.796,23.5,235][Math.floor(Math.random()*7)];a=base*k;b=k;ans=round(base);ex=`تقسیم بر ${fa(k)} یعنی ممیز را ${fa(Math.log10(k))} رقم به چپ می‌بریم: ${fa(a)} ÷ ${fa(k)} = ${fa(ans)}.`;topic='تقسیم بر ۱۰، ۱۰۰ و ۱۰۰۰';
+ } else {
+  let pair=[[4.5,.5],[4.5,.25],[7.2,.8],[3.6,.12],[2.4,.06],[8.4,.7],[1.44,.12],[6.3,.09],[5.04,.4],[2.75,.25],[.84,.07],[9.6,1.2]][Math.floor(Math.random()*12)];a=pair[0];b=pair[1];ans=round(a/b);
+  let power=(Math.round(b*100)===b*100)?100:10;
+  while(Math.abs(b*power-Math.round(b*power))>1e-8)power*=10;
+  ex=`برای طبیعی شدن مقسوم‌علیه، هر دو عدد را در ${fa(power)} ضرب می‌کنیم: ${fa(a)} ÷ ${fa(b)} = ${fa(round(a*power))} ÷ ${fa(round(b*power))} = ${fa(ans)}. خارج‌قسمت تغییر نمی‌کند.`;topic='تقسیم بر عدد اعشاری';
+ }
+ return qobj(a,b,ans,ex,topic);
+}
+function optionsFor(ans){let vals=[round(ans)],deltas=[.1,.2,.5,1,2,5,10,.01];for(let d of deltas){if(vals.length>=4)break;let v=round(ans+d);if(!vals.some(x=>Math.abs(x-v)<.005))vals.push(v);if(vals.length<4){v=round(Math.max(0,ans-d));if(!vals.some(x=>Math.abs(x-v)<.005))vals.push(v);}}return vals.sort(()=>Math.random()-.5);}
+function start(l){level=l;index=0;score=0;correct=0;attempt=[];qs=Array.from({length:10},()=>makeQuestion(l));show('game');loadQuestion();}
+function loadQuestion(){locked=false;remaining=TIME;let q=qs[index];$('levelTitle').textContent='سطح '+LEVELS[level];$('qCount').textContent=`سؤال ${fa(index+1)} از ۱۰`;$('score').textContent='⭐ '+fa(score);$('bar').style.width=(index/10*100)+'%';$('car').style.left=(index/10*82)+'%';$('instruction').textContent=q.topic;$('question').textContent=`${fa(q.a)} ÷ ${fa(q.b)} = ؟`;$('feedback').textContent='';$('correction').classList.add('hidden');$('next').disabled=true;$('timer').textContent=fa(remaining);$('timer').classList.remove('low');
+ let opts=optionsFor(q.ans);$('choices').innerHTML='';opts.forEach((v,i)=>{let b=document.createElement('button');b.className='choice';b.textContent=['الف','ب','ج','د'][i]+' ــ '+fa(v);b.onclick=()=>choose(v,b);$('choices').appendChild(b);});interval=setInterval(()=>{remaining--;updateTimer();if(remaining<=0){stopTimer();timeUp();}},1000);}
+function updateTimer(){$('timer').textContent=fa(remaining);$('timer').classList.toggle('low',remaining<=5);}
+function stopTimer(){if(interval){clearInterval(interval);interval=null;}}
+function record(q,chosen,wasCorrect,timedOut){attempt.push({number:index+1,question:`${fa(q.a)} ÷ ${fa(q.b)}`,chosen:chosen===null?'بدون پاسخ':fa(chosen),answer:fa(q.ans),correct:wasCorrect?'درست':'نادرست',topic:q.topic,seconds:TIME-remaining,timedOut:!!timedOut,explain:q.explain});}
+function choose(v,btn){if(locked)return;locked=true;stopTimer();let q=qs[index],right=Math.abs(v-q.ans)<.005;document.querySelectorAll('.choice').forEach(x=>x.disabled=true);btn.classList.add(right?'correct':'wrong');record(q,v,right,false);if(right){correct++;score+=10+remaining;$('feedback').textContent=`آفرین! ${fa(10+remaining)} امتیاز گرفتی. ⭐`;$('car').style.left=((index+1)/10*82)+'%';}else{$('feedback').textContent='اشکالی ندارد؛ پاسخ صحیح و روش حل را یاد بگیر.';showCorrection(q);}$('score').textContent='⭐ '+fa(score);$('next').disabled=false;}
+function showCorrection(q){$('correction').textContent=`پاسخ درست: ${fa(q.ans)}  |  ${q.explain}`;$('correction').classList.remove('hidden');document.querySelectorAll('.choice').forEach(b=>{let raw=en(b.textContent.replace(/^[الفبجد]\s*ــ\s*/,''));if(Math.abs(Number(raw)-q.ans)<.005)b.classList.add('correct');});}
+function timeUp(){if(locked)return;locked=true;let q=qs[index];record(q,null,false,true);$('feedback').textContent='زمان تمام شد! پاسخ را یاد بگیر و به مسیر ادامه بده.';showCorrection(q);document.querySelectorAll('.choice').forEach(b=>b.disabled=true);$('next').disabled=false;}
+function advance(){index++;if(index<10){loadQuestion();return;}finish();}
+function finish(){stopTimer();let pct=Math.round(correct/10*100),r={id:Date.now()+Math.random(),name:$('student').value.trim(),level:LEVELS[level],correct,score,percent:pct,date:new Date().toLocaleDateString('fa-IR'),details:attempt};results.push(r);saveResults();$('finishText').textContent=`${r.name} عزیز، مسابقه‌ی ${r.level} را به پایان رساندی. ${pct>=80?'عملکرد درخشانی داشتی؛ قهرمان جاده‌ی ریاضی هستی!':pct>=50?'خوب پیش رفتی؛ با تمرین بیشتر رکوردت را بهتر کن.':'هر اشتباه یک فرصت یادگیری است؛ دوباره تلاش کن!'}`;$('fCorrect').textContent=fa(correct)+' از ۱۰';$('fScore').textContent=fa(score);$('fPercent').textContent=fa(pct)+'٪';$('car').style.left='82%';show('finish');}
+function leaveGame(){stopTimer();if(attempt.length){alert('این مسابقه تا پایان در کارنامه ثبت نمی‌شود. برای ثبت نتیجه، ده سؤال را کامل کن.');}show('levels');}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function renderTeacher(){let el=$('teacherContent');if(!results.length){el.innerHTML='<p class="muted">هنوز مسابقه‌ای کامل نشده است.</p>';return;}let avg=Math.round(results.reduce((s,r)=>s+r.percent,0)/results.length);let rows=results.map((r,i)=>`<tr><td>${fa(i+1)}</td><td>${esc(r.name)}</td><td>${r.level}</td><td>${fa(r.correct)} از ۱۰</td><td>${fa(r.score)}</td><td>${fa(r.percent)}٪</td><td>${r.date}</td><td><button class="secondary" onclick="showDetails('${r.id}')">جزئیات</button></td></tr>`).join('');el.innerHTML=`<div class="stats"><div class="stat"><b>${fa(results.length)}</b>تلاش ثبت‌شده</div><div class="stat"><b>${fa(results.reduce((s,r)=>s+r.score,0))}</b>مجموع امتیاز</div><div class="stat"><b>${fa(avg)}٪</b>میانگین کلاس</div></div><div class="tablewrap"><table><thead><tr><th>ردیف</th><th>دانش‌آموز</th><th>سطح</th><th>درست</th><th>امتیاز</th><th>موفقیت</th><th>تاریخ</th><th>بررسی</th></tr></thead><tbody>${rows}</tbody></table></div><div id="details"></div>`;}
+function showDetails(id){let r=results.find(x=>String(x.id)===String(id));if(!r)return;let rows=r.details.map(d=>`<tr><td>${fa(d.number)}</td><td>${d.question}</td><td>${d.chosen}</td><td>${d.answer}</td><td>${d.correct}</td><td>${fa(d.seconds)} ثانیه</td><td>${esc(d.topic)}</td></tr>`).join('');$('details').innerHTML=`<div class="card"><h3>جزئیات عملکرد: ${esc(r.name)} | سطح ${r.level}</h3><div class="tablewrap"><table><thead><tr><th>سؤال</th><th>عبارت</th><th>پاسخ دانش‌آموز</th><th>پاسخ صحیح</th><th>نتیجه</th><th>زمان پاسخ</th><th>مبحث</th></tr></thead><tbody>${rows}</tbody></table></div><button class="secondary no-print" onclick="printDetail('${r.id}')">🖨️ چاپ جزئیات این دانش‌آموز</button></div>`;}
+function printDetail(id){showDetails(id);window.print();}
+function exportCSV(){if(!results.length){alert('هنوز نتیجه‌ای ثبت نشده است.');return;}let rows=[['نام و نام خانوادگی','سطح','پاسخ درست','امتیاز','درصد','تاریخ','شماره سؤال','عبارت','پاسخ دانش‌آموز','پاسخ صحیح','نتیجه','زمان پاسخ','مبحث']];results.forEach(r=>r.details.forEach(d=>rows.push([r.name,r.level,r.correct,r.score,r.percent,r.date,d.number,d.question,d.chosen,d.answer,d.correct,d.seconds,d.topic])));let csv='\ufeff'+rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='gozaresh-kelasi-taghsim-ashari.csv';a.click();URL.revokeObjectURL(a.href);}
+function clearResults(){if(!confirm('همه‌ی کارنامه‌های ذخیره‌شده روی این دستگاه پاک شوند؟'))return;results=[];saveResults();renderTeacher();}
+</script></body></html>
